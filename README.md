@@ -14,7 +14,7 @@ If you use both a phone and a computer, download **both**. On that page, scroll 
 | Android phone | USAD Mobile | `USAD-Mobile-<version>-release.apk` |
 | Windows computer | USAD Desktop | `USAD-Desktop-Setup.exe` |
 
-New to USAD? Start with the `READ ME FIRST` PDF (full guide) or the `QUICK START` picture on the same page.
+New to USAD? Open **User Guide** inside USAD Desktop.
 Ignore "Source code (zip)" and "Source code (tar.gz)": GitHub adds them automatically and you do not need them.
 
 The page itself also has step-by-step install instructions for phone and computer.
